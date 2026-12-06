@@ -1,0 +1,1 @@
+PASS: pending status, tool failure, replan, completion, exclusion reason. DOM stub; no browser capture.

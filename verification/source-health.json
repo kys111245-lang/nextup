@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "data": {
+    "total": 51,
+    "providers": {
+      "devpost": {
+        "ok": true,
+        "count": 40,
+        "pages": 7,
+        "checked_at": "2026-11-19T15:09:56.925575+09:00",
+        "notice": "AI·IT 항목만 수집. 전체 플랫폼 전수 수집이 아닙니다."
+      },
+      "hackerearth": {
+        "ok": true,
+        "count": 1,
+        "pages": 1,
+        "checked_at": "2026-11-19T15:09:57.484496+09:00",
+        "notice": "AI·IT 항목만 수집. 전체 플랫폼 전수 수집이 아닙니다."
+      },
+      "kstartup": {
+        "ok": true,
+        "count": 0,
+        "pages": 1,
+        "checked_at": "2026-11-19T15:09:57.746606+09:00",
+        "notice": "AI·IT 항목만 수집. 전체 플랫폼 전수 수집이 아닙니다."
+      },
+      "wevity": {
+        "ok": true,
+        "count": 6,
+        "pages": 2,
+        "checked_at": "2026-11-19T15:10:03.988847+09:00",
+        "notice": "AI·IT 항목만 수집. 전체 플랫폼 전수 수집이 아닙니다."
+      }
+    },
+    "updated_at": "2026-11-19T15:10:03.988847+09:00"
+  }
+}

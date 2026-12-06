@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-20T10:42:35.354924+09:00",
+  "results": [
+    {
+      "tool": "official_kstartup_announcements",
+      "verified": false,
+      "status": "MISSING_KEY",
+      "received_count": 0,
+      "elapsed_ms": 0
+    },
+    {
+      "tool": "official_msit_announcements",
+      "verified": false,
+      "status": "MISSING_KEY",
+      "received_count": 0,
+      "elapsed_ms": 0
+    },
+    {
+      "tool": "official_kakao_venues",
+      "verified": false,
+      "status": "MISSING_KEY",
+      "received_count": 0,
+      "elapsed_ms": 0
+    }
+  ]
+}

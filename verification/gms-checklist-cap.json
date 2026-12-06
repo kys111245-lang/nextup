@@ -1,0 +1,329 @@
+{
+  "checked_at": "2026-11-20T10:30:17.406008+09:00",
+  "model": "GMS live",
+  "case": "엄격 조건",
+  "request": "마감까지 360일 초과, 국내만, 온라인만인 대회를 찾아줘. 결과가 없으면 다른 검색어로 한 번 더 보되 기간 조건은 유지해줘.",
+  "elapsed_ms": 10935,
+  "model_errors": [],
+  "answer": "재계획 3회 상한에 도달했어요.",
+  "criteria": {
+    "explicit": {
+      "mode": "online",
+      "country": "kr",
+      "remaining_gt": 360
+    },
+    "effective": {
+      "query": "",
+      "kind": "all",
+      "field": "all",
+      "country": "kr",
+      "mode": "online",
+      "ai_only": false,
+      "remaining_gt": 360,
+      "duration_gt": null,
+      "team_size": null,
+      "include_unknown": false,
+      "sort": "recommended"
+    },
+    "follow_up": true
+  },
+  "tool_calls": [
+    "search_contests",
+    "search_contests",
+    "search_contests",
+    "search_contests"
+  ],
+  "events": [
+    {
+      "sequence": 1,
+      "kind": "criteria",
+      "stage": "plan"
+    },
+    {
+      "sequence": 2,
+      "kind": "step_enter",
+      "stage": "plan"
+    },
+    {
+      "sequence": 3,
+      "kind": "llm_decision",
+      "stage": "plan"
+    },
+    {
+      "sequence": 4,
+      "kind": "step_exit",
+      "stage": "plan",
+      "duration_ms": 2526
+    },
+    {
+      "sequence": 5,
+      "kind": "step_enter",
+      "stage": "execute"
+    },
+    {
+      "sequence": 6,
+      "kind": "tool_request",
+      "stage": "execute",
+      "tool": "search_contests",
+      "arguments": {
+        "constraints": {
+          "country": "kr",
+          "mode": "online",
+          "remaining_gt": 360,
+          "sort": "recommended"
+        },
+        "query": "",
+        "as_of": ""
+      }
+    },
+    {
+      "sequence": 7,
+      "kind": "tool_response",
+      "stage": "execute",
+      "tool": "search_contests",
+      "duration_ms": 4,
+      "ok": false,
+      "error": {
+        "code": "BAD_ARGUMENT",
+        "message": "도구 이름 또는 입력 형식을 확인하세요."
+      }
+    },
+    {
+      "sequence": 8,
+      "kind": "step_exit",
+      "stage": "execute",
+      "duration_ms": 8
+    },
+    {
+      "sequence": 9,
+      "kind": "step_enter",
+      "stage": "plan"
+    },
+    {
+      "sequence": 10,
+      "kind": "llm_decision",
+      "stage": "plan"
+    },
+    {
+      "sequence": 11,
+      "kind": "step_exit",
+      "stage": "plan",
+      "duration_ms": 1666
+    },
+    {
+      "sequence": 12,
+      "kind": "step_enter",
+      "stage": "execute"
+    },
+    {
+      "sequence": 13,
+      "kind": "tool_request",
+      "stage": "execute",
+      "tool": "search_contests",
+      "arguments": {
+        "query": "",
+        "constraints": {
+          "country": "kr",
+          "mode": "online",
+          "remaining_gt": 360,
+          "sort": "recommended"
+        }
+      }
+    },
+    {
+      "sequence": 14,
+      "kind": "tool_response",
+      "stage": "execute",
+      "tool": "search_contests",
+      "cache_hit": false,
+      "duration_ms": 9,
+      "ok": true,
+      "error": null
+    },
+    {
+      "sequence": 15,
+      "kind": "step_exit",
+      "stage": "execute",
+      "duration_ms": 14
+    },
+    {
+      "sequence": 16,
+      "kind": "step_enter",
+      "stage": "plan"
+    },
+    {
+      "sequence": 17,
+      "kind": "llm_decision",
+      "stage": "plan"
+    },
+    {
+      "sequence": 18,
+      "kind": "step_exit",
+      "stage": "plan",
+      "duration_ms": 2021
+    },
+    {
+      "sequence": 19,
+      "kind": "step_enter",
+      "stage": "execute"
+    },
+    {
+      "sequence": 20,
+      "kind": "tool_request",
+      "stage": "execute",
+      "tool": "search_contests",
+      "arguments": {
+        "query": "AI 공모전",
+        "constraints": {
+          "country": "kr",
+          "mode": "online",
+          "remaining_gt": 360,
+          "sort": "recommended"
+        }
+      }
+    },
+    {
+      "sequence": 21,
+      "kind": "tool_response",
+      "stage": "execute",
+      "tool": "search_contests",
+      "cache_hit": false,
+      "duration_ms": 8,
+      "ok": true,
+      "error": null
+    },
+    {
+      "sequence": 22,
+      "kind": "replan",
+      "stage": "judge",
+      "attempt": 1
+    },
+    {
+      "sequence": 23,
+      "kind": "step_exit",
+      "stage": "execute",
+      "duration_ms": 16
+    },
+    {
+      "sequence": 24,
+      "kind": "step_enter",
+      "stage": "plan"
+    },
+    {
+      "sequence": 25,
+      "kind": "llm_decision",
+      "stage": "plan"
+    },
+    {
+      "sequence": 26,
+      "kind": "step_exit",
+      "stage": "plan",
+      "duration_ms": 2383
+    },
+    {
+      "sequence": 27,
+      "kind": "step_enter",
+      "stage": "execute"
+    },
+    {
+      "sequence": 28,
+      "kind": "tool_request",
+      "stage": "execute",
+      "tool": "search_contests",
+      "arguments": {
+        "query": "AI 공모전",
+        "constraints": {
+          "country": "kr",
+          "mode": "online",
+          "remaining_gt": 360,
+          "sort": "recommended"
+        }
+      }
+    },
+    {
+      "sequence": 29,
+      "kind": "tool_response",
+      "stage": "execute",
+      "tool": "search_contests",
+      "cache_hit": true,
+      "duration_ms": 4,
+      "ok": true,
+      "error": null
+    },
+    {
+      "sequence": 30,
+      "kind": "replan",
+      "stage": "judge",
+      "attempt": 2
+    },
+    {
+      "sequence": 31,
+      "kind": "step_exit",
+      "stage": "execute",
+      "duration_ms": 12
+    },
+    {
+      "sequence": 32,
+      "kind": "step_enter",
+      "stage": "plan"
+    },
+    {
+      "sequence": 33,
+      "kind": "llm_decision",
+      "stage": "plan"
+    },
+    {
+      "sequence": 34,
+      "kind": "step_exit",
+      "stage": "plan",
+      "duration_ms": 2181
+    },
+    {
+      "sequence": 35,
+      "kind": "step_enter",
+      "stage": "execute"
+    },
+    {
+      "sequence": 36,
+      "kind": "tool_request",
+      "stage": "execute",
+      "tool": "search_contests",
+      "arguments": {
+        "query": "공모전",
+        "constraints": {
+          "country": "kr",
+          "mode": "online",
+          "remaining_gt": 360,
+          "sort": "recommended"
+        }
+      }
+    },
+    {
+      "sequence": 37,
+      "kind": "tool_response",
+      "stage": "execute",
+      "tool": "search_contests",
+      "cache_hit": false,
+      "duration_ms": 5,
+      "ok": true,
+      "error": null
+    },
+    {
+      "sequence": 38,
+      "kind": "replan",
+      "stage": "judge",
+      "attempt": 3
+    },
+    {
+      "sequence": 39,
+      "kind": "step_exit",
+      "stage": "execute",
+      "duration_ms": 13
+    },
+    {
+      "sequence": 40,
+      "kind": "response",
+      "stage": "respond"
+    }
+  ]
+}

@@ -1,0 +1,5147 @@
+{
+  "checked_at": "2026-11-20T10:34:53.355620+09:00",
+  "model": "scripted test double",
+  "scenarios": [
+    {
+      "case": "한 번에 충족",
+      "request": "목록을 검색하고 첫 후보의 상세를 알려줘.",
+      "elapsed_ms": 38,
+      "replans": 0,
+      "result": {
+        "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+        "answer": "공고 상세를 확인했어요.",
+        "items": [
+          {
+            "id": "f5fa0ade3a485853",
+            "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+            "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+            "source": "올콘 · 공고 재게시",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "hybrid",
+            "organizer": "창업진흥원 · 현대건설 · SVC Seoul",
+            "summary": "주거생활 문제를 AI 서비스로 기획·구현하는 해커톤. 12월 7일과 11일은 대면, 중간 일정은 온라인 팀 활동.",
+            "start_date": "2026-11-10",
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": "2026-12-07",
+            "event_end": "2026-12-11",
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "student",
+            "eligibility_note": "국내 대학 재학·휴학 대학생 및 대학원생. 정확한 팀 인원 범위 미확인.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "총상금 200만원",
+            "evidence": [],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "c5e0b6774417acf8",
+            "title": "2026 서울관광 프롬프톤",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "서울관광재단",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "69e3268538dffa27",
+            "title": "2026 AI 서비스 기획 공모전",
+            "url": "https://idea2026.kpii.or.kr/",
+            "source": "한국프로세스혁신협회",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국프로세스혁신협회",
+            "summary": "AI 서비스 아이디어와 교육 연계형 프로젝트를 다루는 공모전. 지정 교육과정 등록 등 추가 참가 조건을 원문에서 확인해야 합니다.",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "지정 교육과정 신규 등록 등 별도 조건 확인 필요.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "extra_eligibility": "지정 교육과정 등록·참여 가능 여부 확인 필요",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "54965c99c36bebfd",
+            "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "매경미디어",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "15827c9e4af62ae6",
+            "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "대구광역시,대구창조경제혁신센터",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "274393021fef78fb",
+            "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국체육산업개발(주)",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-01",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 11,
+              "score": 0
+            }
+          },
+          {
+            "id": "bdee46d513cde68d",
+            "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "(주)아캐인",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-13",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 23,
+              "score": 0
+            }
+          },
+          {
+            "id": "d1e3a63c1379ca0c",
+            "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+            "url": "https://smartcity-ai.kr/notice",
+            "source": "스마트도시협회",
+            "source_kind": "curated_official",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "online",
+            "organizer": "국토교통부 · 스마트도시협회",
+            "summary": "세종·부산 국가시범도시의 문제를 해결할 AI 서비스 아이디어를 제안하는 공모전. 이 카드는 개인 참가 아이디어 트랙 기준입니다.",
+            "start_date": "2026-11-16",
+            "deadline_date": "2026-12-14",
+            "deadline_at": "2026-12-14T18:00:00+09:00",
+            "date_note": "공식 마감: 12월 14일 18:00 KST",
+            "event_start": null,
+            "event_end": null,
+            "team_min": 1,
+            "team_max": 1,
+            "eligibility": "all",
+            "eligibility_note": "아이디어 트랙: 국민 누구나 개인 참가. 14세 미만 법정대리인 동의 필요.",
+            "ai_policy": "conditional",
+            "ai_note": "생성형 AI 활용 시 AI 도구 활용 내역 기재 필요.",
+            "fee": null,
+            "prize": "아이디어 트랙 대상 100만원",
+            "evidence": [
+              {
+                "field": "인원·자격",
+                "text": "Track 01은 개인 참가. 기관 대상 Track 02와 구분합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              },
+              {
+                "field": "AI 규정",
+                "text": "생성형 AI 활용 시 제안서의 AI 도구 활용 내역에 기재하도록 안내합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              }
+            ],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [],
+              "positive": [],
+              "remaining_days": 24.3,
+              "score": 0
+            }
+          },
+          {
+            "id": "0d7e8d0868b6c2d8",
+            "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "중앙대학교",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-31",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 41,
+              "score": 0
+            }
+          },
+          {
+            "id": "0405f51b77b43db2",
+            "title": "Dakar Bitcoin Hack by BTrust",
+            "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:51.271590+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Dakar Bitcoin Days",
+            "summary": "Blockchain · Fintech · Machine Learning/AI",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 900",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "26475",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "e96baa5b56e1a24e",
+            "title": "Build with Gemma - Innovate in Windsor",
+            "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "unknown",
+            "organizer": "Google Developer Groups Windsor",
+            "summary": "Machine Learning/AI",
+            "start_date": "2026-11-13",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$CAD 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "31321",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "ee4777cec6105a48",
+            "title": "SMBP FinHack",
+            "url": "https://smbp-finhack.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Small Money, Big Plan",
+            "summary": "Beginner Friendly · Fintech · Open Ended",
+            "start_date": "2026-11-18",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "32155",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          }
+        ],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.136376+00:00",
+            "kind": "criteria",
+            "stage": "plan",
+            "explicit": {},
+            "carried": false,
+            "effective": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.141370+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.141901+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.142475+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 5,
+            "timestamp": "2026-11-20T01:34:53.143364+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 6,
+            "timestamp": "2026-11-20T01:34:53.143834+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {}
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 7,
+            "timestamp": "2026-11-20T01:34:53.145644+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": false,
+            "duration_ms": 2,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "f5fa0ade3a485853",
+                    "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                    "source": "올콘 · 공고 재게시",
+                    "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "student",
+                    "mode": "hybrid",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "c5e0b6774417acf8",
+                    "title": "2026 서울관광 프롬프톤",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "69e3268538dffa27",
+                    "title": "2026 AI 서비스 기획 공모전",
+                    "source": "한국프로세스혁신협회",
+                    "url": "https://idea2026.kpii.or.kr/",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "54965c99c36bebfd",
+                    "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "15827c9e4af62ae6",
+                    "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "274393021fef78fb",
+                    "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+                    "deadline_date": "2026-12-01",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "bdee46d513cde68d",
+                    "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+                    "deadline_date": "2026-12-13",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "d1e3a63c1379ca0c",
+                    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                    "source": "스마트도시협회",
+                    "url": "https://smartcity-ai.kr/notice",
+                    "deadline_date": "2026-12-14",
+                    "team_min": 1,
+                    "team_max": 1,
+                    "ai_policy": "conditional",
+                    "eligibility": "all",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0d7e8d0868b6c2d8",
+                    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+                    "deadline_date": "2026-12-31",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0405f51b77b43db2",
+                    "title": "Dakar Bitcoin Hack by BTrust",
+                    "source": "Devpost",
+                    "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "e96baa5b56e1a24e",
+                    "title": "Build with Gemma - Innovate in Windsor",
+                    "source": "Devpost",
+                    "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "ee4777cec6105a48",
+                    "title": "SMBP FinHack",
+                    "source": "Devpost",
+                    "url": "https://smbp-finhack.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "IT"
+                    ]
+                  }
+                ],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 8,
+            "timestamp": "2026-11-20T01:34:53.153245+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 9
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 9,
+            "timestamp": "2026-11-20T01:34:53.154223+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 10,
+            "timestamp": "2026-11-20T01:34:53.154737+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "get_contest_detail"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 11,
+            "timestamp": "2026-11-20T01:34:53.155481+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 12,
+            "timestamp": "2026-11-20T01:34:53.156274+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 13,
+            "timestamp": "2026-11-20T01:34:53.156743+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "get_contest_detail",
+            "arguments": {
+              "contest_id": "f5fa0ade3a485853"
+            }
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 14,
+            "timestamp": "2026-11-20T01:34:53.157770+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "get_contest_detail",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "id": "f5fa0ade3a485853",
+                "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                "source": "올콘 · 공고 재게시",
+                "source_kind": "curated_listing",
+                "checked_at": "2026-11-19T14:00:00+09:00",
+                "kind": "hackathon",
+                "fields": [
+                  "AI",
+                  "IT"
+                ],
+                "country": "kr",
+                "mode": "hybrid",
+                "organizer": "창업진흥원 · 현대건설 · SVC Seoul",
+                "summary": "주거생활 문제를 AI 서비스로 기획·구현하는 해커톤. 12월 7일과 11일은 대면, 중간 일정은 온라인 팀 활동.",
+                "start_date": "2026-11-10",
+                "deadline_date": "2026-11-29",
+                "deadline_at": null,
+                "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+                "event_start": "2026-12-07",
+                "event_end": "2026-12-11",
+                "team_min": null,
+                "team_max": null,
+                "eligibility": "student",
+                "eligibility_note": "국내 대학 재학·휴학 대학생 및 대학원생. 정확한 팀 인원 범위 미확인.",
+                "ai_policy": "unknown",
+                "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+                "fee": null,
+                "prize": "총상금 200만원",
+                "evidence": []
+              }
+            }
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 15,
+            "timestamp": "2026-11-20T01:34:53.159838+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 3
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 16,
+            "timestamp": "2026-11-20T01:34:53.160600+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 17,
+            "timestamp": "2026-11-20T01:34:53.161160+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": []
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 18,
+            "timestamp": "2026-11-20T01:34:53.161704+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "bc2e637b-dc8a-40b5-aa5e-7fbd94034bc5",
+            "request_id": "99f73f32-c471-4abf-be19-1e1ff22dd774",
+            "sequence": 19,
+            "timestamp": "2026-11-20T01:34:53.162699+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "공고 상세를 확인했어요.",
+            "candidate_count": 12,
+            "tool_calls": [
+              "search_contests",
+              "get_contest_detail"
+            ],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [
+          "search_contests",
+          "get_contest_detail"
+        ],
+        "logging_failures": 0,
+        "limited": false
+      }
+    },
+    {
+      "case": "재계획",
+      "request": "첫 검색이 비면 다른 키워드를 써줘.",
+      "elapsed_ms": 35,
+      "replans": 2,
+      "result": {
+        "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+        "answer": "조건을 유지해 다른 후보를 확인했어요.",
+        "items": [
+          {
+            "id": "f5fa0ade3a485853",
+            "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+            "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+            "source": "올콘 · 공고 재게시",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "hybrid",
+            "organizer": "창업진흥원 · 현대건설 · SVC Seoul",
+            "summary": "주거생활 문제를 AI 서비스로 기획·구현하는 해커톤. 12월 7일과 11일은 대면, 중간 일정은 온라인 팀 활동.",
+            "start_date": "2026-11-10",
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": "2026-12-07",
+            "event_end": "2026-12-11",
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "student",
+            "eligibility_note": "국내 대학 재학·휴학 대학생 및 대학원생. 정확한 팀 인원 범위 미확인.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "총상금 200만원",
+            "evidence": [],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "c5e0b6774417acf8",
+            "title": "2026 서울관광 프롬프톤",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "서울관광재단",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "69e3268538dffa27",
+            "title": "2026 AI 서비스 기획 공모전",
+            "url": "https://idea2026.kpii.or.kr/",
+            "source": "한국프로세스혁신협회",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국프로세스혁신협회",
+            "summary": "AI 서비스 아이디어와 교육 연계형 프로젝트를 다루는 공모전. 지정 교육과정 등록 등 추가 참가 조건을 원문에서 확인해야 합니다.",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "지정 교육과정 신규 등록 등 별도 조건 확인 필요.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "extra_eligibility": "지정 교육과정 등록·참여 가능 여부 확인 필요",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "54965c99c36bebfd",
+            "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "매경미디어",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "15827c9e4af62ae6",
+            "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "대구광역시,대구창조경제혁신센터",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "274393021fef78fb",
+            "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국체육산업개발(주)",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-01",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 11,
+              "score": 0
+            }
+          },
+          {
+            "id": "bdee46d513cde68d",
+            "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "(주)아캐인",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-13",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 23,
+              "score": 0
+            }
+          },
+          {
+            "id": "d1e3a63c1379ca0c",
+            "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+            "url": "https://smartcity-ai.kr/notice",
+            "source": "스마트도시협회",
+            "source_kind": "curated_official",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "online",
+            "organizer": "국토교통부 · 스마트도시협회",
+            "summary": "세종·부산 국가시범도시의 문제를 해결할 AI 서비스 아이디어를 제안하는 공모전. 이 카드는 개인 참가 아이디어 트랙 기준입니다.",
+            "start_date": "2026-11-16",
+            "deadline_date": "2026-12-14",
+            "deadline_at": "2026-12-14T18:00:00+09:00",
+            "date_note": "공식 마감: 12월 14일 18:00 KST",
+            "event_start": null,
+            "event_end": null,
+            "team_min": 1,
+            "team_max": 1,
+            "eligibility": "all",
+            "eligibility_note": "아이디어 트랙: 국민 누구나 개인 참가. 14세 미만 법정대리인 동의 필요.",
+            "ai_policy": "conditional",
+            "ai_note": "생성형 AI 활용 시 AI 도구 활용 내역 기재 필요.",
+            "fee": null,
+            "prize": "아이디어 트랙 대상 100만원",
+            "evidence": [
+              {
+                "field": "인원·자격",
+                "text": "Track 01은 개인 참가. 기관 대상 Track 02와 구분합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              },
+              {
+                "field": "AI 규정",
+                "text": "생성형 AI 활용 시 제안서의 AI 도구 활용 내역에 기재하도록 안내합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              }
+            ],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [],
+              "positive": [],
+              "remaining_days": 24.3,
+              "score": 0
+            }
+          },
+          {
+            "id": "0d7e8d0868b6c2d8",
+            "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "중앙대학교",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-31",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 41,
+              "score": 0
+            }
+          },
+          {
+            "id": "0405f51b77b43db2",
+            "title": "Dakar Bitcoin Hack by BTrust",
+            "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:51.271590+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Dakar Bitcoin Days",
+            "summary": "Blockchain · Fintech · Machine Learning/AI",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 900",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "26475",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "e96baa5b56e1a24e",
+            "title": "Build with Gemma - Innovate in Windsor",
+            "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "unknown",
+            "organizer": "Google Developer Groups Windsor",
+            "summary": "Machine Learning/AI",
+            "start_date": "2026-11-13",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$CAD 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "31321",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "ee4777cec6105a48",
+            "title": "SMBP FinHack",
+            "url": "https://smbp-finhack.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Small Money, Big Plan",
+            "summary": "Beginner Friendly · Fintech · Open Ended",
+            "start_date": "2026-11-18",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "32155",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          }
+        ],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.165066+00:00",
+            "kind": "criteria",
+            "stage": "plan",
+            "explicit": {},
+            "carried": false,
+            "effective": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.167665+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.168353+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.168884+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 5,
+            "timestamp": "2026-11-20T01:34:53.169716+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 6,
+            "timestamp": "2026-11-20T01:34:53.170205+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 7,
+            "timestamp": "2026-11-20T01:34:53.171698+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 8,
+            "timestamp": "2026-11-20T01:34:53.172700+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 3
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 9,
+            "timestamp": "2026-11-20T01:34:53.173617+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 10,
+            "timestamp": "2026-11-20T01:34:53.174112+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 11,
+            "timestamp": "2026-11-20T01:34:53.174728+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 12,
+            "timestamp": "2026-11-20T01:34:53.175464+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 13,
+            "timestamp": "2026-11-20T01:34:53.175907+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {}
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 14,
+            "timestamp": "2026-11-20T01:34:53.177251+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "f5fa0ade3a485853",
+                    "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                    "source": "올콘 · 공고 재게시",
+                    "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "student",
+                    "mode": "hybrid",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "c5e0b6774417acf8",
+                    "title": "2026 서울관광 프롬프톤",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "69e3268538dffa27",
+                    "title": "2026 AI 서비스 기획 공모전",
+                    "source": "한국프로세스혁신협회",
+                    "url": "https://idea2026.kpii.or.kr/",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "54965c99c36bebfd",
+                    "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "15827c9e4af62ae6",
+                    "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "274393021fef78fb",
+                    "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+                    "deadline_date": "2026-12-01",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "bdee46d513cde68d",
+                    "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+                    "deadline_date": "2026-12-13",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "d1e3a63c1379ca0c",
+                    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                    "source": "스마트도시협회",
+                    "url": "https://smartcity-ai.kr/notice",
+                    "deadline_date": "2026-12-14",
+                    "team_min": 1,
+                    "team_max": 1,
+                    "ai_policy": "conditional",
+                    "eligibility": "all",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0d7e8d0868b6c2d8",
+                    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+                    "deadline_date": "2026-12-31",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0405f51b77b43db2",
+                    "title": "Dakar Bitcoin Hack by BTrust",
+                    "source": "Devpost",
+                    "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "e96baa5b56e1a24e",
+                    "title": "Build with Gemma - Innovate in Windsor",
+                    "source": "Devpost",
+                    "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "ee4777cec6105a48",
+                    "title": "SMBP FinHack",
+                    "source": "Devpost",
+                    "url": "https://smbp-finhack.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "IT"
+                    ]
+                  }
+                ],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 15,
+            "timestamp": "2026-11-20T01:34:53.184576+00:00",
+            "kind": "replan",
+            "stage": "judge",
+            "attempt": 1,
+            "rationale": "조건을 유지하며 다른 후보를 검색합니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 16,
+            "timestamp": "2026-11-20T01:34:53.185138+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 9
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 17,
+            "timestamp": "2026-11-20T01:34:53.185909+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 18,
+            "timestamp": "2026-11-20T01:34:53.186396+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 19,
+            "timestamp": "2026-11-20T01:34:53.186920+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 20,
+            "timestamp": "2026-11-20T01:34:53.187968+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 21,
+            "timestamp": "2026-11-20T01:34:53.188466+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {}
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 22,
+            "timestamp": "2026-11-20T01:34:53.188946+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": true,
+            "duration_ms": 0,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "f5fa0ade3a485853",
+                    "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                    "source": "올콘 · 공고 재게시",
+                    "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "student",
+                    "mode": "hybrid",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "c5e0b6774417acf8",
+                    "title": "2026 서울관광 프롬프톤",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "69e3268538dffa27",
+                    "title": "2026 AI 서비스 기획 공모전",
+                    "source": "한국프로세스혁신협회",
+                    "url": "https://idea2026.kpii.or.kr/",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "54965c99c36bebfd",
+                    "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "15827c9e4af62ae6",
+                    "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "274393021fef78fb",
+                    "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+                    "deadline_date": "2026-12-01",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "bdee46d513cde68d",
+                    "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+                    "deadline_date": "2026-12-13",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "d1e3a63c1379ca0c",
+                    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                    "source": "스마트도시협회",
+                    "url": "https://smartcity-ai.kr/notice",
+                    "deadline_date": "2026-12-14",
+                    "team_min": 1,
+                    "team_max": 1,
+                    "ai_policy": "conditional",
+                    "eligibility": "all",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0d7e8d0868b6c2d8",
+                    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+                    "deadline_date": "2026-12-31",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0405f51b77b43db2",
+                    "title": "Dakar Bitcoin Hack by BTrust",
+                    "source": "Devpost",
+                    "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "e96baa5b56e1a24e",
+                    "title": "Build with Gemma - Innovate in Windsor",
+                    "source": "Devpost",
+                    "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "ee4777cec6105a48",
+                    "title": "SMBP FinHack",
+                    "source": "Devpost",
+                    "url": "https://smbp-finhack.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "IT"
+                    ]
+                  }
+                ],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 23,
+            "timestamp": "2026-11-20T01:34:53.195614+00:00",
+            "kind": "replan",
+            "stage": "judge",
+            "attempt": 2,
+            "rationale": "조건을 유지하며 다른 후보를 검색합니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 24,
+            "timestamp": "2026-11-20T01:34:53.196115+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 8
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 25,
+            "timestamp": "2026-11-20T01:34:53.196829+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 26,
+            "timestamp": "2026-11-20T01:34:53.197432+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": []
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 27,
+            "timestamp": "2026-11-20T01:34:53.197926+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 0
+          },
+          {
+            "session_id": "928bc3b0-83b6-42ce-922d-9589c9ed2885",
+            "request_id": "fd26c6ea-7c94-4c07-adea-280812535bbe",
+            "sequence": 28,
+            "timestamp": "2026-11-20T01:34:53.198727+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "조건을 유지해 다른 후보를 확인했어요.",
+            "candidate_count": 12,
+            "tool_calls": [
+              "search_contests",
+              "search_contests",
+              "search_contests"
+            ],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [
+          "search_contests",
+          "search_contests",
+          "search_contests"
+        ],
+        "logging_failures": 0,
+        "limited": false
+      }
+    },
+    {
+      "case": "상한 도달",
+      "request": "맞는 항목이 나올 때까지 계속 찾아줘.",
+      "elapsed_ms": 26,
+      "replans": 3,
+      "result": {
+        "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+        "answer": "재계획 3회 상한에 도달했어요.",
+        "items": [],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.200784+00:00",
+            "kind": "criteria",
+            "stage": "plan",
+            "explicit": {},
+            "carried": false,
+            "effective": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.203145+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.203628+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.204286+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 5,
+            "timestamp": "2026-11-20T01:34:53.205154+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 6,
+            "timestamp": "2026-11-20T01:34:53.205684+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 7,
+            "timestamp": "2026-11-20T01:34:53.208323+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": false,
+            "duration_ms": 3,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 8,
+            "timestamp": "2026-11-20T01:34:53.209440+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 4
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 9,
+            "timestamp": "2026-11-20T01:34:53.210198+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 10,
+            "timestamp": "2026-11-20T01:34:53.210772+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 11,
+            "timestamp": "2026-11-20T01:34:53.211345+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 12,
+            "timestamp": "2026-11-20T01:34:53.212185+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 13,
+            "timestamp": "2026-11-20T01:34:53.212632+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 14,
+            "timestamp": "2026-11-20T01:34:53.213183+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": true,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 15,
+            "timestamp": "2026-11-20T01:34:53.214139+00:00",
+            "kind": "replan",
+            "stage": "judge",
+            "attempt": 1,
+            "rationale": "조건을 유지하며 다른 후보를 검색합니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 16,
+            "timestamp": "2026-11-20T01:34:53.214698+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 2
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 17,
+            "timestamp": "2026-11-20T01:34:53.215504+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 18,
+            "timestamp": "2026-11-20T01:34:53.215953+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 19,
+            "timestamp": "2026-11-20T01:34:53.216534+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 20,
+            "timestamp": "2026-11-20T01:34:53.217457+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 21,
+            "timestamp": "2026-11-20T01:34:53.218026+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 22,
+            "timestamp": "2026-11-20T01:34:53.218641+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": true,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 23,
+            "timestamp": "2026-11-20T01:34:53.219590+00:00",
+            "kind": "replan",
+            "stage": "judge",
+            "attempt": 2,
+            "rationale": "조건을 유지하며 다른 후보를 검색합니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 24,
+            "timestamp": "2026-11-20T01:34:53.220074+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 2
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 25,
+            "timestamp": "2026-11-20T01:34:53.220761+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 26,
+            "timestamp": "2026-11-20T01:34:53.221240+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 27,
+            "timestamp": "2026-11-20T01:34:53.221806+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 28,
+            "timestamp": "2026-11-20T01:34:53.222614+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 29,
+            "timestamp": "2026-11-20T01:34:53.223179+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 30,
+            "timestamp": "2026-11-20T01:34:53.223707+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": true,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 31,
+            "timestamp": "2026-11-20T01:34:53.224633+00:00",
+            "kind": "replan",
+            "stage": "judge",
+            "attempt": 3,
+            "rationale": "조건을 유지하며 다른 후보를 검색합니다."
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 32,
+            "timestamp": "2026-11-20T01:34:53.225110+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 2
+          },
+          {
+            "session_id": "2ae81c59-85ca-4f5b-87b0-ebea08607f0d",
+            "request_id": "5c72cc82-dda4-4068-8d18-5a9ec062fef9",
+            "sequence": 33,
+            "timestamp": "2026-11-20T01:34:53.225767+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "재계획 3회 상한에 도달했어요.",
+            "candidate_count": 0,
+            "tool_calls": [
+              "search_contests",
+              "search_contests",
+              "search_contests",
+              "search_contests"
+            ],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [
+          "search_contests",
+          "search_contests",
+          "search_contests",
+          "search_contests"
+        ],
+        "logging_failures": 0,
+        "limited": true
+      }
+    },
+    {
+      "case": "도구 하나 실패",
+      "request": "없는 공고도 조회하고 목록 검색은 계속해줘.",
+      "elapsed_ms": 23,
+      "replans": 0,
+      "result": {
+        "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+        "answer": "상세 조회는 실패했지만 목록을 확인했어요.",
+        "items": [
+          {
+            "id": "f5fa0ade3a485853",
+            "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+            "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+            "source": "올콘 · 공고 재게시",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "hybrid",
+            "organizer": "창업진흥원 · 현대건설 · SVC Seoul",
+            "summary": "주거생활 문제를 AI 서비스로 기획·구현하는 해커톤. 12월 7일과 11일은 대면, 중간 일정은 온라인 팀 활동.",
+            "start_date": "2026-11-10",
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": "2026-12-07",
+            "event_end": "2026-12-11",
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "student",
+            "eligibility_note": "국내 대학 재학·휴학 대학생 및 대학원생. 정확한 팀 인원 범위 미확인.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "총상금 200만원",
+            "evidence": [],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "c5e0b6774417acf8",
+            "title": "2026 서울관광 프롬프톤",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "서울관광재단",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-29",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 9,
+              "score": 0
+            }
+          },
+          {
+            "id": "69e3268538dffa27",
+            "title": "2026 AI 서비스 기획 공모전",
+            "url": "https://idea2026.kpii.or.kr/",
+            "source": "한국프로세스혁신협회",
+            "source_kind": "curated_listing",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국프로세스혁신협회",
+            "summary": "AI 서비스 아이디어와 교육 연계형 프로젝트를 다루는 공모전. 지정 교육과정 등록 등 추가 참가 조건을 원문에서 확인해야 합니다.",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "지정 교육과정 신규 등록 등 별도 조건 확인 필요.",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "extra_eligibility": "지정 교육과정 등록·참여 가능 여부 확인 필요",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "54965c99c36bebfd",
+            "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "매경미디어",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "15827c9e4af62ae6",
+            "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "대구광역시,대구창조경제혁신센터",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-11-30",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 10,
+              "score": 0
+            }
+          },
+          {
+            "id": "274393021fef78fb",
+            "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "한국체육산업개발(주)",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-01",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 11,
+              "score": 0
+            }
+          },
+          {
+            "id": "bdee46d513cde68d",
+            "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "(주)아캐인",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-13",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 23,
+              "score": 0
+            }
+          },
+          {
+            "id": "d1e3a63c1379ca0c",
+            "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+            "url": "https://smartcity-ai.kr/notice",
+            "source": "스마트도시협회",
+            "source_kind": "curated_official",
+            "checked_at": "2026-11-19T14:00:00+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "online",
+            "organizer": "국토교통부 · 스마트도시협회",
+            "summary": "세종·부산 국가시범도시의 문제를 해결할 AI 서비스 아이디어를 제안하는 공모전. 이 카드는 개인 참가 아이디어 트랙 기준입니다.",
+            "start_date": "2026-11-16",
+            "deadline_date": "2026-12-14",
+            "deadline_at": "2026-12-14T18:00:00+09:00",
+            "date_note": "공식 마감: 12월 14일 18:00 KST",
+            "event_start": null,
+            "event_end": null,
+            "team_min": 1,
+            "team_max": 1,
+            "eligibility": "all",
+            "eligibility_note": "아이디어 트랙: 국민 누구나 개인 참가. 14세 미만 법정대리인 동의 필요.",
+            "ai_policy": "conditional",
+            "ai_note": "생성형 AI 활용 시 AI 도구 활용 내역 기재 필요.",
+            "fee": null,
+            "prize": "아이디어 트랙 대상 100만원",
+            "evidence": [
+              {
+                "field": "인원·자격",
+                "text": "Track 01은 개인 참가. 기관 대상 Track 02와 구분합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              },
+              {
+                "field": "AI 규정",
+                "text": "생성형 AI 활용 시 제안서의 AI 도구 활용 내역에 기재하도록 안내합니다.",
+                "url": "https://smartcity-ai.kr/notice"
+              }
+            ],
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [],
+              "positive": [],
+              "remaining_days": 24.3,
+              "score": 0
+            }
+          },
+          {
+            "id": "0d7e8d0868b6c2d8",
+            "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+            "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+            "source": "위비티",
+            "source_kind": "public_html",
+            "checked_at": "2026-11-19T15:09:59.467559+09:00",
+            "kind": "contest",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "kr",
+            "mode": "unknown",
+            "organizer": "중앙대학교",
+            "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+            "start_date": null,
+            "deadline_date": "2026-12-31",
+            "deadline_at": null,
+            "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": null,
+            "evidence": [],
+            "deadline_estimated": true,
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 41,
+              "score": 0
+            }
+          },
+          {
+            "id": "0405f51b77b43db2",
+            "title": "Dakar Bitcoin Hack by BTrust",
+            "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:51.271590+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Dakar Bitcoin Days",
+            "summary": "Blockchain · Fintech · Machine Learning/AI",
+            "start_date": "2026-10-26",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 900",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "26475",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "e96baa5b56e1a24e",
+            "title": "Build with Gemma - Innovate in Windsor",
+            "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "AI",
+              "IT"
+            ],
+            "country": "global",
+            "mode": "unknown",
+            "organizer": "Google Developer Groups Windsor",
+            "summary": "Machine Learning/AI",
+            "start_date": "2026-11-13",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$CAD 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "31321",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          },
+          {
+            "id": "ee4777cec6105a48",
+            "title": "SMBP FinHack",
+            "url": "https://smbp-finhack.devpost.com/",
+            "source": "Devpost",
+            "source_kind": "public_feed",
+            "checked_at": "2026-11-19T15:09:56.925575+09:00",
+            "kind": "hackathon",
+            "fields": [
+              "IT"
+            ],
+            "country": "global",
+            "mode": "online",
+            "organizer": "Small Money, Big Plan",
+            "summary": "Beginner Friendly · Fintech · Open Ended",
+            "start_date": "2026-11-18",
+            "deadline_date": "2026-11-20",
+            "deadline_at": null,
+            "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+            "event_start": null,
+            "event_end": null,
+            "team_min": null,
+            "team_max": null,
+            "eligibility": "unknown",
+            "eligibility_note": "참가 자격 원문 확인 필요",
+            "ai_policy": "unknown",
+            "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+            "fee": null,
+            "prize": "$ 0",
+            "evidence": [],
+            "source_state": "open",
+            "provider_id": "32155",
+            "assessment": {
+              "status": "eligible",
+              "reasons": [],
+              "unknown": [],
+              "warnings": [
+                "목록 피드 기반 · 상세 참가 규정 확인 필요"
+              ],
+              "positive": [],
+              "remaining_days": 0,
+              "score": 0
+            }
+          }
+        ],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.227371+00:00",
+            "kind": "criteria",
+            "stage": "plan",
+            "explicit": {},
+            "carried": false,
+            "effective": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.229758+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.230304+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "get_contest_detail"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.230838+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 5,
+            "timestamp": "2026-11-20T01:34:53.231559+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 6,
+            "timestamp": "2026-11-20T01:34:53.232025+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "get_contest_detail",
+            "arguments": {
+              "contest_id": "missing"
+            }
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 7,
+            "timestamp": "2026-11-20T01:34:53.233243+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "get_contest_detail",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": false,
+              "error": {
+                "code": "NOT_FOUND",
+                "message": "공고 ID가 없습니다."
+              }
+            }
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 8,
+            "timestamp": "2026-11-20T01:34:53.233894+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 2
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 9,
+            "timestamp": "2026-11-20T01:34:53.234746+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 10,
+            "timestamp": "2026-11-20T01:34:53.235247+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contests"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 11,
+            "timestamp": "2026-11-20T01:34:53.235889+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 12,
+            "timestamp": "2026-11-20T01:34:53.236634+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 13,
+            "timestamp": "2026-11-20T01:34:53.237106+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contests",
+            "arguments": {}
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 14,
+            "timestamp": "2026-11-20T01:34:53.238803+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contests",
+            "cache_hit": false,
+            "duration_ms": 2,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "f5fa0ade3a485853",
+                    "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                    "source": "올콘 · 공고 재게시",
+                    "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "student",
+                    "mode": "hybrid",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "c5e0b6774417acf8",
+                    "title": "2026 서울관광 프롬프톤",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+                    "deadline_date": "2026-11-29",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "69e3268538dffa27",
+                    "title": "2026 AI 서비스 기획 공모전",
+                    "source": "한국프로세스혁신협회",
+                    "url": "https://idea2026.kpii.or.kr/",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "54965c99c36bebfd",
+                    "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "15827c9e4af62ae6",
+                    "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+                    "deadline_date": "2026-11-30",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "274393021fef78fb",
+                    "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+                    "deadline_date": "2026-12-01",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "bdee46d513cde68d",
+                    "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+                    "deadline_date": "2026-12-13",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "d1e3a63c1379ca0c",
+                    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                    "source": "스마트도시협회",
+                    "url": "https://smartcity-ai.kr/notice",
+                    "deadline_date": "2026-12-14",
+                    "team_min": 1,
+                    "team_max": 1,
+                    "ai_policy": "conditional",
+                    "eligibility": "all",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0d7e8d0868b6c2d8",
+                    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+                    "source": "위비티",
+                    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+                    "deadline_date": "2026-12-31",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "0405f51b77b43db2",
+                    "title": "Dakar Bitcoin Hack by BTrust",
+                    "source": "Devpost",
+                    "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "e96baa5b56e1a24e",
+                    "title": "Build with Gemma - Innovate in Windsor",
+                    "source": "Devpost",
+                    "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "unknown",
+                    "fields": [
+                      "AI",
+                      "IT"
+                    ]
+                  },
+                  {
+                    "id": "ee4777cec6105a48",
+                    "title": "SMBP FinHack",
+                    "source": "Devpost",
+                    "url": "https://smbp-finhack.devpost.com/",
+                    "deadline_date": "2026-11-20",
+                    "team_min": null,
+                    "team_max": null,
+                    "ai_policy": "unknown",
+                    "eligibility": "unknown",
+                    "mode": "online",
+                    "fields": [
+                      "IT"
+                    ]
+                  }
+                ],
+                "total_matching_fixed_filters": 50,
+                "effective_filters": {
+                  "query": "",
+                  "kind": "all",
+                  "field": "all",
+                  "country": "all",
+                  "mode": "all",
+                  "ai_only": false,
+                  "remaining_gt": null,
+                  "duration_gt": null,
+                  "team_size": null,
+                  "include_unknown": false,
+                  "sort": "recommended"
+                },
+                "checked_date": "2026-11-20",
+                "requested_date": "2026-11-20",
+                "date_notice": null,
+                "exclusions": [],
+                "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+              }
+            }
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 15,
+            "timestamp": "2026-11-20T01:34:53.245509+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 8
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 16,
+            "timestamp": "2026-11-20T01:34:53.246373+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 17,
+            "timestamp": "2026-11-20T01:34:53.246836+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": []
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 18,
+            "timestamp": "2026-11-20T01:34:53.247622+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "f9309e74-6a75-4fce-80cb-917f128a5589",
+            "request_id": "1821350e-47a5-4e5e-b547-fa474ec65801",
+            "sequence": 19,
+            "timestamp": "2026-11-20T01:34:53.248535+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "상세 조회는 실패했지만 목록을 확인했어요.",
+            "candidate_count": 12,
+            "tool_calls": [
+              "get_contest_detail",
+              "search_contests"
+            ],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [
+          "get_contest_detail",
+          "search_contests"
+        ],
+        "logging_failures": 0,
+        "limited": false
+      }
+    },
+    {
+      "case": "도구 불필요",
+      "request": "안녕하세요",
+      "elapsed_ms": 5,
+      "replans": 0,
+      "result": {
+        "session_id": "bde1433d-27bc-4312-8297-59ed97bbe52c",
+        "answer": "안녕하세요.",
+        "items": [],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "bde1433d-27bc-4312-8297-59ed97bbe52c",
+            "request_id": "8a7bd117-ddd5-49f0-8ffc-3cb17c09c6bd",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.252340+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "bde1433d-27bc-4312-8297-59ed97bbe52c",
+            "request_id": "8a7bd117-ddd5-49f0-8ffc-3cb17c09c6bd",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.252813+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": []
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "bde1433d-27bc-4312-8297-59ed97bbe52c",
+            "request_id": "8a7bd117-ddd5-49f0-8ffc-3cb17c09c6bd",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.253772+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "bde1433d-27bc-4312-8297-59ed97bbe52c",
+            "request_id": "8a7bd117-ddd5-49f0-8ffc-3cb17c09c6bd",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.254579+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "안녕하세요.",
+            "candidate_count": 0,
+            "tool_calls": [],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [],
+        "logging_failures": 0,
+        "limited": false
+      }
+    },
+    {
+      "case": "보조 근거 검색",
+      "request": "대회 관련 근거를 찾아줘.",
+      "elapsed_ms": 17,
+      "replans": 0,
+      "result": {
+        "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+        "answer": "공고 근거 조회를 마쳤어요.",
+        "items": [],
+        "excluded_items": [],
+        "criteria": {
+          "explicit": {},
+          "effective": {
+            "query": "",
+            "kind": "all",
+            "field": "all",
+            "country": "all",
+            "mode": "all",
+            "ai_only": false,
+            "remaining_gt": null,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          },
+          "follow_up": false
+        },
+        "events": [
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 1,
+            "timestamp": "2026-11-20T01:34:53.255949+00:00",
+            "kind": "criteria",
+            "stage": "plan",
+            "explicit": {},
+            "carried": false,
+            "effective": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 2,
+            "timestamp": "2026-11-20T01:34:53.258690+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 3,
+            "timestamp": "2026-11-20T01:34:53.259214+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contest_evidence"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 4,
+            "timestamp": "2026-11-20T01:34:53.259877+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 5,
+            "timestamp": "2026-11-20T01:34:53.260644+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 6,
+            "timestamp": "2026-11-20T01:34:53.261121+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contest_evidence",
+            "arguments": {
+              "query": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아"
+            }
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 7,
+            "timestamp": "2026-11-20T01:34:53.262391+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contest_evidence",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "d1e3a63c1379ca0c",
+                    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                    "organizer": "국토교통부 · 스마트도시협회",
+                    "url": "https://smartcity-ai.kr/notice",
+                    "mode": "online",
+                    "source": "스마트도시협회",
+                    "summary": "세종·부산 국가시범도시의 문제를 해결할 AI 서비스 아이디어를 제안하는 공모전. 이 카드는 개인 참가 아이디어 트랙 기준입니다.",
+                    "evidence": [
+                      {
+                        "field": "인원·자격",
+                        "text": "Track 01은 개인 참가. 기관 대상 Track 02와 구분합니다.",
+                        "url": "https://smartcity-ai.kr/notice"
+                      },
+                      {
+                        "field": "AI 규정",
+                        "text": "생성형 AI 활용 시 제안서의 AI 도구 활용 내역에 기재하도록 안내합니다.",
+                        "url": "https://smartcity-ai.kr/notice"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 8,
+            "timestamp": "2026-11-20T01:34:53.263724+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 3
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 9,
+            "timestamp": "2026-11-20T01:34:53.264569+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 10,
+            "timestamp": "2026-11-20T01:34:53.265436+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": [
+                "search_contest_evidence"
+              ]
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 11,
+            "timestamp": "2026-11-20T01:34:53.266038+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 12,
+            "timestamp": "2026-11-20T01:34:53.266820+00:00",
+            "kind": "step_enter",
+            "stage": "execute"
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 13,
+            "timestamp": "2026-11-20T01:34:53.267477+00:00",
+            "kind": "tool_request",
+            "stage": "execute",
+            "tool": "search_contest_evidence",
+            "arguments": {
+              "query": "__nothing__"
+            }
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 14,
+            "timestamp": "2026-11-20T01:34:53.268643+00:00",
+            "kind": "tool_response",
+            "stage": "execute",
+            "tool": "search_contest_evidence",
+            "cache_hit": false,
+            "duration_ms": 1,
+            "result": {
+              "ok": false,
+              "error": {
+                "code": "NO_RESULTS",
+                "message": "일치하는 공고 근거가 없어요."
+              }
+            }
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 15,
+            "timestamp": "2026-11-20T01:34:53.269380+00:00",
+            "kind": "step_exit",
+            "stage": "execute",
+            "duration_ms": 2
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 16,
+            "timestamp": "2026-11-20T01:34:53.270138+00:00",
+            "kind": "step_enter",
+            "stage": "plan"
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 17,
+            "timestamp": "2026-11-20T01:34:53.270581+00:00",
+            "kind": "llm_decision",
+            "stage": "plan",
+            "decision": {
+              "tools": []
+            },
+            "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 18,
+            "timestamp": "2026-11-20T01:34:53.271089+00:00",
+            "kind": "step_exit",
+            "stage": "plan",
+            "duration_ms": 1
+          },
+          {
+            "session_id": "fc8bcdc1-1f9a-4f65-8142-1b6fbbd1d2d8",
+            "request_id": "a34ade1e-11a7-416c-8c41-093d8315b950",
+            "sequence": 19,
+            "timestamp": "2026-11-20T01:34:53.271700+00:00",
+            "kind": "response",
+            "stage": "respond",
+            "answer": "공고 근거 조회를 마쳤어요.",
+            "candidate_count": 0,
+            "tool_calls": [
+              "search_contest_evidence",
+              "search_contest_evidence"
+            ],
+            "excluded_items": []
+          }
+        ],
+        "tool_calls": [
+          "search_contest_evidence",
+          "search_contest_evidence"
+        ],
+        "logging_failures": 0,
+        "limited": false
+      }
+    }
+  ],
+  "reference_date_case": {
+    "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+    "answer": "현재 목록 기준으로 확인했어요.",
+    "items": [
+      {
+        "id": "f5fa0ade3a485853",
+        "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+        "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+        "source": "올콘 · 공고 재게시",
+        "source_kind": "curated_listing",
+        "checked_at": "2026-11-19T14:00:00+09:00",
+        "kind": "hackathon",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "hybrid",
+        "organizer": "창업진흥원 · 현대건설 · SVC Seoul",
+        "summary": "주거생활 문제를 AI 서비스로 기획·구현하는 해커톤. 12월 7일과 11일은 대면, 중간 일정은 온라인 팀 활동.",
+        "start_date": "2026-11-10",
+        "deadline_date": "2026-11-29",
+        "deadline_at": null,
+        "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+        "event_start": "2026-12-07",
+        "event_end": "2026-12-11",
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "student",
+        "eligibility_note": "국내 대학 재학·휴학 대학생 및 대학원생. 정확한 팀 인원 범위 미확인.",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": "총상금 200만원",
+        "evidence": [],
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 9,
+          "score": 0
+        }
+      },
+      {
+        "id": "c5e0b6774417acf8",
+        "title": "2026 서울관광 프롬프톤",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "hackathon",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "서울관광재단",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-11-29",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 9,
+          "score": 0
+        }
+      },
+      {
+        "id": "69e3268538dffa27",
+        "title": "2026 AI 서비스 기획 공모전",
+        "url": "https://idea2026.kpii.or.kr/",
+        "source": "한국프로세스혁신협회",
+        "source_kind": "curated_listing",
+        "checked_at": "2026-11-19T14:00:00+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "한국프로세스혁신협회",
+        "summary": "AI 서비스 아이디어와 교육 연계형 프로젝트를 다루는 공모전. 지정 교육과정 등록 등 추가 참가 조건을 원문에서 확인해야 합니다.",
+        "start_date": "2026-10-26",
+        "deadline_date": "2026-11-30",
+        "deadline_at": null,
+        "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "지정 교육과정 신규 등록 등 별도 조건 확인 필요.",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "extra_eligibility": "지정 교육과정 등록·참여 가능 여부 확인 필요",
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 10,
+          "score": 0
+        }
+      },
+      {
+        "id": "54965c99c36bebfd",
+        "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "매경미디어",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-11-30",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 10,
+          "score": 0
+        }
+      },
+      {
+        "id": "15827c9e4af62ae6",
+        "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "대구광역시,대구창조경제혁신센터",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-11-30",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 10,
+          "score": 0
+        }
+      },
+      {
+        "id": "274393021fef78fb",
+        "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "contest",
+        "fields": [
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "한국체육산업개발(주)",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-12-01",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 11,
+          "score": 0
+        }
+      },
+      {
+        "id": "bdee46d513cde68d",
+        "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "(주)아캐인",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-12-13",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 23,
+          "score": 0
+        }
+      },
+      {
+        "id": "d1e3a63c1379ca0c",
+        "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+        "url": "https://smartcity-ai.kr/notice",
+        "source": "스마트도시협회",
+        "source_kind": "curated_official",
+        "checked_at": "2026-11-19T14:00:00+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "online",
+        "organizer": "국토교통부 · 스마트도시협회",
+        "summary": "세종·부산 국가시범도시의 문제를 해결할 AI 서비스 아이디어를 제안하는 공모전. 이 카드는 개인 참가 아이디어 트랙 기준입니다.",
+        "start_date": "2026-11-16",
+        "deadline_date": "2026-12-14",
+        "deadline_at": "2026-12-14T18:00:00+09:00",
+        "date_note": "공식 마감: 12월 14일 18:00 KST",
+        "event_start": null,
+        "event_end": null,
+        "team_min": 1,
+        "team_max": 1,
+        "eligibility": "all",
+        "eligibility_note": "아이디어 트랙: 국민 누구나 개인 참가. 14세 미만 법정대리인 동의 필요.",
+        "ai_policy": "conditional",
+        "ai_note": "생성형 AI 활용 시 AI 도구 활용 내역 기재 필요.",
+        "fee": null,
+        "prize": "아이디어 트랙 대상 100만원",
+        "evidence": [
+          {
+            "field": "인원·자격",
+            "text": "Track 01은 개인 참가. 기관 대상 Track 02와 구분합니다.",
+            "url": "https://smartcity-ai.kr/notice"
+          },
+          {
+            "field": "AI 규정",
+            "text": "생성형 AI 활용 시 제안서의 AI 도구 활용 내역에 기재하도록 안내합니다.",
+            "url": "https://smartcity-ai.kr/notice"
+          }
+        ],
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [],
+          "positive": [],
+          "remaining_days": 24.3,
+          "score": 0
+        }
+      },
+      {
+        "id": "0d7e8d0868b6c2d8",
+        "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+        "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+        "source": "위비티",
+        "source_kind": "public_html",
+        "checked_at": "2026-11-19T15:09:59.467559+09:00",
+        "kind": "contest",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "kr",
+        "mode": "unknown",
+        "organizer": "중앙대학교",
+        "summary": "AI·IT 관련 모집 공고. 상세 참가 규정은 원문 확인이 필요합니다.",
+        "start_date": null,
+        "deadline_date": "2026-12-31",
+        "deadline_at": null,
+        "date_note": "목록 D-day를 확인일 기준으로 환산한 추정 날짜. 정확한 마감은 원문 확인 필요.",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": null,
+        "evidence": [],
+        "deadline_estimated": true,
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 41,
+          "score": 0
+        }
+      },
+      {
+        "id": "0405f51b77b43db2",
+        "title": "Dakar Bitcoin Hack by BTrust",
+        "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+        "source": "Devpost",
+        "source_kind": "public_feed",
+        "checked_at": "2026-11-19T15:09:51.271590+09:00",
+        "kind": "hackathon",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "global",
+        "mode": "online",
+        "organizer": "Dakar Bitcoin Days",
+        "summary": "Blockchain · Fintech · Machine Learning/AI",
+        "start_date": "2026-10-26",
+        "deadline_date": "2026-11-20",
+        "deadline_at": null,
+        "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": "$ 900",
+        "evidence": [],
+        "source_state": "open",
+        "provider_id": "26475",
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 0,
+          "score": 0
+        }
+      },
+      {
+        "id": "e96baa5b56e1a24e",
+        "title": "Build with Gemma - Innovate in Windsor",
+        "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+        "source": "Devpost",
+        "source_kind": "public_feed",
+        "checked_at": "2026-11-19T15:09:56.925575+09:00",
+        "kind": "hackathon",
+        "fields": [
+          "AI",
+          "IT"
+        ],
+        "country": "global",
+        "mode": "unknown",
+        "organizer": "Google Developer Groups Windsor",
+        "summary": "Machine Learning/AI",
+        "start_date": "2026-11-13",
+        "deadline_date": "2026-11-20",
+        "deadline_at": null,
+        "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": "$CAD 0",
+        "evidence": [],
+        "source_state": "open",
+        "provider_id": "31321",
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 0,
+          "score": 0
+        }
+      },
+      {
+        "id": "ee4777cec6105a48",
+        "title": "SMBP FinHack",
+        "url": "https://smbp-finhack.devpost.com/",
+        "source": "Devpost",
+        "source_kind": "public_feed",
+        "checked_at": "2026-11-19T15:09:56.925575+09:00",
+        "kind": "hackathon",
+        "fields": [
+          "IT"
+        ],
+        "country": "global",
+        "mode": "online",
+        "organizer": "Small Money, Big Plan",
+        "summary": "Beginner Friendly · Fintech · Open Ended",
+        "start_date": "2026-11-18",
+        "deadline_date": "2026-11-20",
+        "deadline_at": null,
+        "date_note": "원문 날짜 기준 · 마감 시각/시간대 확인 필요",
+        "event_start": null,
+        "event_end": null,
+        "team_min": null,
+        "team_max": null,
+        "eligibility": "unknown",
+        "eligibility_note": "참가 자격 원문 확인 필요",
+        "ai_policy": "unknown",
+        "ai_note": "AI 주제와 생성형 AI 사용 허용은 다릅니다. 사용 규정 미확인.",
+        "fee": null,
+        "prize": "$ 0",
+        "evidence": [],
+        "source_state": "open",
+        "provider_id": "32155",
+        "assessment": {
+          "status": "eligible",
+          "reasons": [],
+          "unknown": [],
+          "warnings": [
+            "목록 피드 기반 · 상세 참가 규정 확인 필요"
+          ],
+          "positive": [],
+          "remaining_days": 0,
+          "score": 0
+        }
+      }
+    ],
+    "excluded_items": [],
+    "criteria": {
+      "explicit": {},
+      "effective": {
+        "query": "",
+        "kind": "all",
+        "field": "all",
+        "country": "all",
+        "mode": "all",
+        "ai_only": false,
+        "remaining_gt": null,
+        "duration_gt": null,
+        "team_size": null,
+        "include_unknown": false,
+        "sort": "recommended"
+      },
+      "follow_up": false
+    },
+    "events": [
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 1,
+        "timestamp": "2026-11-20T01:34:53.273140+00:00",
+        "kind": "criteria",
+        "stage": "plan",
+        "explicit": {},
+        "carried": false,
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "all",
+          "country": "all",
+          "mode": "all",
+          "ai_only": false,
+          "remaining_gt": null,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        }
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 2,
+        "timestamp": "2026-11-20T01:34:53.275658+00:00",
+        "kind": "step_enter",
+        "stage": "plan"
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 3,
+        "timestamp": "2026-11-20T01:34:53.276157+00:00",
+        "kind": "llm_decision",
+        "stage": "plan",
+        "decision": {
+          "tools": [
+            "search_contests"
+          ]
+        },
+        "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 4,
+        "timestamp": "2026-11-20T01:34:53.276695+00:00",
+        "kind": "step_exit",
+        "stage": "plan",
+        "duration_ms": 1
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 5,
+        "timestamp": "2026-11-20T01:34:53.277525+00:00",
+        "kind": "step_enter",
+        "stage": "execute"
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 6,
+        "timestamp": "2026-11-20T01:34:53.278038+00:00",
+        "kind": "tool_request",
+        "stage": "execute",
+        "tool": "search_contests",
+        "arguments": {
+          "as_of": "2099-01-01"
+        }
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 7,
+        "timestamp": "2026-11-20T01:34:53.279674+00:00",
+        "kind": "tool_response",
+        "stage": "execute",
+        "tool": "search_contests",
+        "cache_hit": false,
+        "duration_ms": 2,
+        "result": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "id": "f5fa0ade3a485853",
+                "title": "2026 SVC Seoul AI 해커톤 with 현대건설",
+                "source": "올콘 · 공고 재게시",
+                "url": "https://www.all-con.co.kr/view/contest/544942?device=pc",
+                "deadline_date": "2026-11-29",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "student",
+                "mode": "hybrid",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "c5e0b6774417acf8",
+                "title": "2026 서울관광 프롬프톤",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+                "deadline_date": "2026-11-29",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "69e3268538dffa27",
+                "title": "2026 AI 서비스 기획 공모전",
+                "source": "한국프로세스혁신협회",
+                "url": "https://idea2026.kpii.or.kr/",
+                "deadline_date": "2026-11-30",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "54965c99c36bebfd",
+                "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+                "deadline_date": "2026-11-30",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "15827c9e4af62ae6",
+                "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+                "deadline_date": "2026-11-30",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "274393021fef78fb",
+                "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+                "deadline_date": "2026-12-01",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "IT"
+                ]
+              },
+              {
+                "id": "bdee46d513cde68d",
+                "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+                "deadline_date": "2026-12-13",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "d1e3a63c1379ca0c",
+                "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+                "source": "스마트도시협회",
+                "url": "https://smartcity-ai.kr/notice",
+                "deadline_date": "2026-12-14",
+                "team_min": 1,
+                "team_max": 1,
+                "ai_policy": "conditional",
+                "eligibility": "all",
+                "mode": "online",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "0d7e8d0868b6c2d8",
+                "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+                "source": "위비티",
+                "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+                "deadline_date": "2026-12-31",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "0405f51b77b43db2",
+                "title": "Dakar Bitcoin Hack by BTrust",
+                "source": "Devpost",
+                "url": "https://dakar-bitcoin-hack-2026.devpost.com/",
+                "deadline_date": "2026-11-20",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "online",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "e96baa5b56e1a24e",
+                "title": "Build with Gemma - Innovate in Windsor",
+                "source": "Devpost",
+                "url": "https://innovate-in-windsor-hackathon.devpost.com/",
+                "deadline_date": "2026-11-20",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "unknown",
+                "fields": [
+                  "AI",
+                  "IT"
+                ]
+              },
+              {
+                "id": "ee4777cec6105a48",
+                "title": "SMBP FinHack",
+                "source": "Devpost",
+                "url": "https://smbp-finhack.devpost.com/",
+                "deadline_date": "2026-11-20",
+                "team_min": null,
+                "team_max": null,
+                "ai_policy": "unknown",
+                "eligibility": "unknown",
+                "mode": "online",
+                "fields": [
+                  "IT"
+                ]
+              }
+            ],
+            "total_matching_fixed_filters": 50,
+            "effective_filters": {
+              "query": "",
+              "kind": "all",
+              "field": "all",
+              "country": "all",
+              "mode": "all",
+              "ai_only": false,
+              "remaining_gt": null,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            },
+            "checked_date": "2026-11-20",
+            "requested_date": "2099-01-01",
+            "date_notice": "요청 기준일 2099-01-01의 목록은 조회할 수 없어 현재 카탈로그(2026-11-20 기준)로 확인했어요.",
+            "exclusions": [],
+            "coverage": "Devpost 모집 중 목록 최대 20페이지, HackerEarth 공개 피드, K-Startup RSS, 위비티 IT 분야 최대 5페이지 및 출처 확인 국내 공고. 전 세계 모든 공모전을 보장하지 않습니다."
+          }
+        }
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 8,
+        "timestamp": "2026-11-20T01:34:53.286362+00:00",
+        "kind": "step_exit",
+        "stage": "execute",
+        "duration_ms": 8
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 9,
+        "timestamp": "2026-11-20T01:34:53.287304+00:00",
+        "kind": "step_enter",
+        "stage": "plan"
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 10,
+        "timestamp": "2026-11-20T01:34:53.287762+00:00",
+        "kind": "llm_decision",
+        "stage": "plan",
+        "decision": {
+          "tools": []
+        },
+        "rationale": "요청과 이전 도구 결과를 기준으로 다음 행동을 선택했습니다."
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 11,
+        "timestamp": "2026-11-20T01:34:53.288458+00:00",
+        "kind": "step_exit",
+        "stage": "plan",
+        "duration_ms": 1
+      },
+      {
+        "session_id": "1f7c4822-7fd8-479e-9d59-63976ccbd2a1",
+        "request_id": "202a79d3-c6f4-4dab-aec0-961392281432",
+        "sequence": 12,
+        "timestamp": "2026-11-20T01:34:53.289298+00:00",
+        "kind": "response",
+        "stage": "respond",
+        "answer": "현재 목록 기준으로 확인했어요.",
+        "candidate_count": 12,
+        "tool_calls": [
+          "search_contests"
+        ],
+        "excluded_items": []
+      }
+    ],
+    "tool_calls": [
+      "search_contests"
+    ],
+    "logging_failures": 0,
+    "limited": false
+  },
+  "checks": [
+    "event persistence and isolation",
+    "unsubscribed run",
+    "logger failure continues",
+    "log API list/read/delete and no update",
+    "tool registry matches config"
+  ]
+}

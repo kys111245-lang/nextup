@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "data": {
+    "schema_version": 6,
+    "contest_id": "d1e3a63c1379ca0c",
+    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙",
+    "generated_at": "2026-11-19T15:53:35.205402+09:00",
+    "sections": {
+      "overview": [
+        {
+          "id": "bc547e39113f",
+          "text": "공모명은 2026 국가시범도시 AI 아이디어·기술 공모전 아이디어 트랙이며, 국민과 기업의 제안을 통해 미래 도시 서비스 모델 도출을 목표로 한다.",
+          "requirement": "required",
+          "scope": "selected",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": "2026 국가시범도시 AI 아이디어·기술 공모전",
+          "evidence_verified": true
+        }
+      ],
+      "topic": [],
+      "eligibility": [
+        {
+          "id": "cd38f9704f05",
+          "text": "Track 01은 국민 누구나 개인참가 가능하며 만 14세 미만은 법정대리인 동의서를 첨부해야 한다.",
+          "requirement": "required",
+          "scope": "selected",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        }
+      ],
+      "deliverables": [
+        {
+          "id": "d93c3210fdb0",
+          "text": "Track 01 제안서는 항목별 직접 입력(6개 항목)이며 첨부파일은 ZIP/JPG/PNG/MP4/PDF로 최대 25MB씩 10개까지 가능하다.",
+          "requirement": "required",
+          "scope": "selected",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        },
+        {
+          "id": "a79e1b331235",
+          "text": "Track 01 제안서 항목은 이름이 노출되지 않도록 심사공정 준수를 위한 항목 구성에 주의해야 한다.",
+          "requirement": "required",
+          "scope": "common",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        }
+      ],
+      "format": [],
+      "method": [
+        {
+          "id": "b30652f9240b",
+          "text": "접수는 공모전 홈페이지의 온라인 접수로만 가능하며 방문·우편·이메일 접수는 받지 않는다.",
+          "requirement": "required",
+          "scope": "common",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        }
+      ],
+      "timeline": [
+        {
+          "id": "ffd523220996",
+          "text": "접수 기간은 2026.11.16(월)부터 2026.12.14(월) 18:00까지이다.",
+          "requirement": "required",
+          "scope": "common",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        }
+      ],
+      "judging": [],
+      "ai": [
+        {
+          "id": "f2fdeee94ef9",
+          "text": "생성형 AI를 사용한 경우 'AI 도구 활용 내역'에 기재해야 한다.",
+          "requirement": "optional",
+          "scope": "common",
+          "source_url": "https://smartcity-ai.kr/notice",
+          "source_kind": "html",
+          "quote": null,
+          "evidence_verified": true
+        }
+      ],
+      "cautions": []
+    },
+    "checklist": [
+      {
+        "id": "d93c3210fdb0",
+        "text": "Track 01 제안서는 항목별 직접 입력(6개 항목)이며 첨부파일은 ZIP/JPG/PNG/MP4/PDF로 최대 25MB씩 10개까지 가능하다.",
+        "group": "제출해야 할 것",
+        "requirement": "required",
+        "source_url": "https://smartcity-ai.kr/notice"
+      },
+      {
+        "id": "a79e1b331235",
+        "text": "Track 01 제안서 항목은 이름이 노출되지 않도록 심사공정 준수를 위한 항목 구성에 주의해야 한다.",
+        "group": "제출해야 할 것",
+        "requirement": "required",
+        "source_url": "https://smartcity-ai.kr/notice"
+      },
+      {
+        "id": "b30652f9240b",
+        "text": "접수는 공모전 홈페이지의 온라인 접수로만 가능하며 방문·우편·이메일 접수는 받지 않는다.",
+        "group": "제출 방법",
+        "requirement": "required",
+        "source_url": "https://smartcity-ai.kr/notice"
+      },
+      {
+        "id": "ffd523220996",
+        "text": "접수 기간은 2026.11.16(월)부터 2026.12.14(월) 18:00까지이다.",
+        "group": "주요 일정",
+        "requirement": "required",
+        "source_url": "https://smartcity-ai.kr/notice"
+      }
+    ],
+    "missing_sections": [
+      "주제·목적",
+      "제출 규격",
+      "평가 기준",
+      "주의 사항"
+    ],
+    "sources": [
+      {
+        "url": "https://smartcity-ai.kr/notice",
+        "kind": "html",
+        "truncated": false
+      }
+    ],
+    "notices": [
+      "예시 분석의 모호한 문장은 화면 검토 후 제외했습니다."
+    ],
+    "rejected_facts": 2,
+    "notice": "실제 원문 근거 문단에 연결한 AI 요약입니다. 의미 해석 오류나 공고 변경 가능성이 있으니 제출 전 원문을 확인하세요. 이미지·HWP 및 다른 호스트 첨부파일은 자동 분석하지 않습니다."
+  },
+  "cached": false
+}

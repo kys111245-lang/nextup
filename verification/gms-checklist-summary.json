@@ -1,0 +1,1060 @@
+{
+  "checked_at": "2026-11-20T10:34:16.130820+09:00",
+  "model": "GMS live",
+  "results": [
+    {
+      "case": "검색",
+      "request": "국내만, 온라인만, 마감까지 7일 초과인 AI 대회를 검색해줘.",
+      "elapsed_ms": 34309,
+      "model_errors": [],
+      "answer": "다음 조건으로 국내·온라인·마감일 7일 초과 대회를 검색한 결과, 해당 조건에 맞는 AI 대회는 하나 발견되었습니다.\n\n- 대회명: 2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙\n- 주최/출처: 스마트도시협회\n- 접수 방식: 온라인 접수(홈페이지 접수)\n- 마감일: 2026-12-14 18:00\n- 참여 자격: 개인 참가 가능(만 14세 미만은 법정대리인 동의 필요)\n- 주요 제출물: 아이디어 제안서(Track 01), 첨부파일 최대 10개, 각 파일 25MB 이하; 원본 자료는 링크로 제공 가능\n- 주의사항: 저작권·지식재산권 관련 조항, 표절 등 불이익 조항, 제출물의 구글 드라이브 링크 공개 설정 유지 필요\n- 링크: https://smartcity-ai.kr/notice\n\n참고: 원문 근거를 기반으로 정리했으며, 세부 규정은 공모전 공지 원문에서 반드시 확인하시길 권합니다. 더 자세한 내용 비교나 팀 적합성 확인이 필요하시면 말씀해 주세요. 그 외 동일 조건의 다른 대회가 추가로 있는지, 최신 업데이트를 원하시면 바로 추가 탐색해 드리겠습니다.",
+      "criteria": {
+        "explicit": {
+          "mode": "online",
+          "country": "kr",
+          "field": "AI",
+          "remaining_gt": 7
+        },
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "AI",
+          "country": "kr",
+          "mode": "online",
+          "ai_only": false,
+          "remaining_gt": 7,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": false
+      },
+      "tool_calls": [
+        "search_contests",
+        "summarize_contest"
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "criteria",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 4,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 3619
+        },
+        {
+          "sequence": 5,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 6,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "sort": "recommended",
+            "as_of": null,
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "online",
+              "ai_only": false,
+              "remaining_gt": 7,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "duration_ms": 4,
+          "ok": false,
+          "error": {
+            "code": "BAD_ARGUMENT",
+            "message": "도구 이름 또는 입력 형식을 확인하세요."
+          }
+        },
+        {
+          "sequence": 8,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 7
+        },
+        {
+          "sequence": 9,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 10,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 11,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2617
+        },
+        {
+          "sequence": 12,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 13,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "as_of": null,
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "online",
+              "ai_only": false,
+              "remaining_gt": 7,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "duration_ms": 5,
+          "ok": false,
+          "error": {
+            "code": "BAD_ARGUMENT",
+            "message": "도구 이름 또는 입력 형식을 확인하세요."
+          }
+        },
+        {
+          "sequence": 15,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 8
+        },
+        {
+          "sequence": 16,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 17,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 18,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2416
+        },
+        {
+          "sequence": 19,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 20,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "as_of": "",
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "online",
+              "ai_only": false,
+              "remaining_gt": 7,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 21,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 6,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 22,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 11
+        },
+        {
+          "sequence": 23,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 24,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 25,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2652
+        },
+        {
+          "sequence": 26,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 27,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "summarize_contest",
+          "arguments": {
+            "contest_id": "d1e3a63c1379ca0c"
+          }
+        },
+        {
+          "sequence": 28,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "summarize_contest",
+          "cache_hit": false,
+          "duration_ms": 18625,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 29,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 18635
+        },
+        {
+          "sequence": 30,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 31,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 32,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 4215
+        },
+        {
+          "sequence": 33,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    },
+    {
+      "case": "후속 조건 수정",
+      "request": "이전 조건에서 오프라인으로 바꿔줘. 대회를 다시 검색해줘.",
+      "elapsed_ms": 9941,
+      "model_errors": [],
+      "answer": "요청대로 오프라인(mode: offline) 조건으로 국내 AI 대회를 재검색했습니다. 현재 고정 필터에 맞는 “참가 자격 남은 인원(remaining_gt) 7 이상”인 오프라인 AI 대회는 찾지 못했습니다. 검색 결과에 포함된 후보 중 사실상 조건은 충족했으나 진행 방식 등에서 제외된 사례가 하나 있었고, 그 대회는 마감 방식/진행 방식이 현재 필터와 불일치해 제외되었습니다. 즉, 현재 조건으로 확정 후보가 없습니다.\n\n다음 선택지 제안:\n- 남은 조건은 그대로 두고, remaining_gt를 더 낮추거나 다른 기간을 허용하는 등 필터를 완화해야 후보를 찾을 수 있습니다.\n- 혹은 국내가 아닌 글로벌/다른 지역으로 확대하거나, 오프라인 외에 하이브리드도 허용하는 방향으로 조정해 찾을 수 있습니다.\n\n원하시면 필터를 어떤 방향으로 완화해 다시 검색해 드리겠습니다. 팀 정보는 여전히 필요하니, 맞춤 추천을 원하시면 팀 정보를 공유해 주세요.",
+      "criteria": {
+        "explicit": {
+          "mode": "offline"
+        },
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "AI",
+          "country": "kr",
+          "mode": "offline",
+          "ai_only": false,
+          "remaining_gt": 7,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": true
+      },
+      "tool_calls": [
+        "search_contests",
+        "search_contests"
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "criteria",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 4,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2102
+        },
+        {
+          "sequence": 5,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 6,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "kind": "all",
+            "field": "AI",
+            "country": "kr",
+            "mode": "offline",
+            "ai_only": false,
+            "remaining_gt": 7,
+            "duration_gt": null,
+            "team_size": null,
+            "include_unknown": false,
+            "sort": "recommended"
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "duration_ms": 7,
+          "ok": false,
+          "error": {
+            "code": "BAD_ARGUMENT",
+            "message": "도구 이름 또는 입력 형식을 확인하세요."
+          }
+        },
+        {
+          "sequence": 8,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 12
+        },
+        {
+          "sequence": 9,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 10,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 11,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2039
+        },
+        {
+          "sequence": 12,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 13,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "offline",
+              "ai_only": false,
+              "remaining_gt": 7,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 15,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 9
+        },
+        {
+          "sequence": 16,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 17,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 18,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2752
+        },
+        {
+          "sequence": 19,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 20,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "offline",
+              "ai_only": false,
+              "remaining_gt": 7,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 21,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": true,
+          "duration_ms": 5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 22,
+          "kind": "replan",
+          "stage": "judge",
+          "attempt": 1
+        },
+        {
+          "sequence": 23,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 14
+        },
+        {
+          "sequence": 24,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 25,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 26,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2922
+        },
+        {
+          "sequence": 27,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    },
+    {
+      "case": "조건 일부만 제공",
+      "request": "온라인만 검색해줘.",
+      "elapsed_ms": 12451,
+      "model_errors": [],
+      "answer": "다음과 같이 온라인(online) 조건으로 검색된 AI/IT 분야 대회를 확인했습니다. 국내 오프라인 필터를 유지하며 확정 후보를 찾은 상태에서 온라인 중심으로 확장해 본 결과, 아래 대회들이 조회됩니다.\n\n- 2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙 | 주최: 스마트도시협회(국토교통부) | 나라: kr | 마감: 2026-12-14 | 모드: online | 참가자: 개인 가능(아이디어 트랙) | AI 규정: 생성형 AI 활용 시 내역 기재 필요\n- Dakar Bitcoin Hack by BTrust | 주최: Dakar Bitcoin Days | 나라: 글로벌 | 마감: 2026-11-20 | 모드: online | 주제: Blockchain/Fintech/ML/AI\n- SMBP FinHack | 주최: Devpost | 마감: 2026-11-20 | 모드: online | 분야: IT | AI 정책 상세 불확실\n- AI@UCF Semester Sprint | 주최: Devpost | 마감: 2026-11-20 | 모드: online | 분야: AI/IT | AI 정책 상세 불확실\n- STEM2Connect AI Hackathon | 주최: Devpost | 마감: 2026-11-21 | 모드: online | 분야: AI/IT\n- Teens Hack Houston Hackathon | 주최: Devpost | 마감: 2026-11-21 | 모드: online | 분야: IT\n- Bridge The Gap Hacks | 주최: Devpost | 마감: 2026-11-21 | 모드: online | 분야: AI/IT\n- Creators AI Winter Challenge | 주최: Devpost | 마감: 2026-11-21 | 모드: online | 분야: AI/IT\n- KUK VIRTUAL HACKATHON | 주최: Devpost | 마감: 2026-11-22 | 모드: online | 분야: AI/IT\n- Taskforge | 주최: Devpost | 마감: 2026-11-24 | 모드: online | 분야: IT\n- OBSCURA: Satellite AI Research Challenge | 주최: Devpost | 마감: 2026-11-24 | 모드: online | 분야: AI/IT\n- HackWithAditya | 주최: Devpost | 마감: 2026-11-25 | 모드: online | 분야: AI/IT\n\n참고사항\n- 위 목록은 현재 확인된 온라인 대회 중 일부이며, 각 대회의 자격 요건이나 AI 사용 규정은 원문 공고를 반드시 확인해야 합니다. 일부 대회의 자격·AI 사용 정책은 확인이 필요합니다.\n- 팀 정보가 아직 없어 맞춤 추천은 어렵습니다. 팀 구성을 알려주시면 팀 적합성 판단과 자격 여부에 근거한 후보를 더 구체적으로 제시해 드리겠습니다.\n- 특정 대회의 세부 요건(제출물 형식, 평가 기준, 준비 체크리스트 등)을 알려드리길 원하시면 해당 대회의 원문을 바탕으로 요약해 드리겠습니다.\n\n다음 단계로 어떤 대회를 중심으로 더 자세히 확인해 볼까요? 원하시면 특정 대회의 공고를 골라 요약·제출물 요건·평가 기준 등을 확인해 드리겠습니다. 또한 팀 정보를 공유해 주시면 맞춤 추천으로 진행하겠습니다.",
+      "criteria": {
+        "explicit": {
+          "mode": "online"
+        },
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "all",
+          "country": "all",
+          "mode": "online",
+          "ai_only": false,
+          "remaining_gt": null,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": false
+      },
+      "tool_calls": [
+        "search_contests",
+        "get_contest_detail",
+        "get_contest_detail"
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "criteria",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 4,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2718
+        },
+        {
+          "sequence": 5,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 6,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "constraints": {
+              "mode": "online"
+            },
+            "sort": "recommended"
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 8,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 21
+        },
+        {
+          "sequence": 9,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 10,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 11,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 3882
+        },
+        {
+          "sequence": 12,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 13,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "arguments": {
+            "contest_id": "d1e3a63c1379ca0c"
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "cache_hit": false,
+          "duration_ms": 5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 15,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "arguments": {
+            "contest_id": "0405f51b77b43db2"
+          }
+        },
+        {
+          "sequence": 16,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "cache_hit": false,
+          "duration_ms": 4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 17,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 18
+        },
+        {
+          "sequence": 18,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 19,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 20,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 5750
+        },
+        {
+          "sequence": 21,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    },
+    {
+      "case": "도구 불필요",
+      "request": "안녕하세요. 인사만 해 주세요.",
+      "elapsed_ms": 2642,
+      "model_errors": [],
+      "answer": "안녕하세요! NEXTUP 공모전 탐색 도우미입니다. 필요한 AI/IT 분야의 대회를 찾아 도와드릴게요.",
+      "criteria": {
+        "explicit": {},
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "all",
+          "country": "all",
+          "mode": "all",
+          "ai_only": false,
+          "remaining_gt": null,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": false
+      },
+      "tool_calls": [],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2623
+        },
+        {
+          "sequence": 4,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    },
+    {
+      "case": "도구 실패 후 계속",
+      "request": "없는 공고 ID checklist-missing을 상세 조회한 후 대회 목록을 검색해줘.",
+      "elapsed_ms": 13316,
+      "model_errors": [],
+      "answer": "요청하신 checklist-missing 상세 조회: 해당 공고 ID는 데이터베이스에 존재하지 않는 것으로 확인되었습니다.\n\n대회 목록(현재 조회 결과)\n- 2026 SVC Seoul AI 해커톤 with 현대건설\n  - ID: f5fa0ade3a485853\n  - 출처: 올콘 · 공고 재게시\n  - URL: https://www.all-con.co.kr/view/contest/544942?device=pc\n  - 마감: 2026-11-29\n  - 모드/분야: hybrid, AI·IT\n  - 최소 팀원수/최대 팀원수: 미기재\n  - 자격: 학생\n- 2026 AI 서비스 기획 공모전\n  - ID: 69e3268538dffa27\n  - 출처: 한국프로세스혁신협회\n  - URL: https://idea2026.kpii.or.kr/\n  - 마감: 2026-11-30\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- 2026 서울관광 프롬프톤\n  - ID: c5e0b6774417acf8\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294\n  - 마감: 2026-11-30\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- [제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상\n  - ID: 54965c99c36bebfd\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073\n  - 마감: 2026-12-01\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- 2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회\n  - ID: 15827c9e4af62ae6\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236\n  - 마감: 2026-12-01\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- [한국체육산업개발(주)] 공공데이터 활용 경진대회\n  - ID: 274393021fef78fb\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160\n  - 마감: 2026-12-02\n  - 모드/분야: unknown, IT\n  - 자격: unknown\n- 2026년 서울교육 AI 활용 공모전\n  - ID: 4be83a4297d894ac\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438\n  - 마감: 2026-12-12\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- 2026 국가시범도시 AI 아이디어·기술 공모전 · 아이디어 트랙\n  - ID: d1e3a63c1379ca0c\n  - 출처: 스마트도시협회\n  - URL: https://smartcity-ai.kr/notice\n  - 마감: 2026-12-14\n  - 팀 규모: 최소 1\n  - AI 정책: conditional\n  - 자격: all\n  - 모드: online\n  - 분야: AI·IT\n- VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전\n  - ID: bdee46d513cde68d\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343\n  - 마감: 2026-12-14\n  - 모드/분야: unknown, AI·IT\n  - 자격: unknown\n- 2026 AI 플레이 콘텐츠 제작 공모전\n  - ID: 0d7e8d0868b6c2d8\n  - 출처: 위비티\n  - URL: https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800\n  - 마감: 2027-01-01\n  - 모드/분야: unknown, AI·IT\n- Dakar Bitcoin Hack by BTrust\n  - ID: 0405f51b77b43db2\n  - 출처: Devpost\n  - URL: https://dakar-bitcoin-hack-2026.devpost.com/\n  - 마감: 2026-11-20\n  - 모드: online\n  - 분야: AI·IT\n- Build with Gemma - Innovate in Windsor\n  - ID: e96baa5b56e1a24e\n  - 출처: Devpost\n  - URL: https://innovate-in-windsor-hackathon.devpost.com/\n  - 마감: 2026-11-20\n  - 모드/분야: unknown, AI·IT\n\n다음 단계를 제안드립니다\n- 팀 적합성 확인: 관심 대회들에 대해 팀 구성 요건(팀원 수, 자격 등)을 확인해 드리려면 팀 정보 확인이 필요합니다. 원하시면 contest_ids를 알려주시면 맞춤 판단 코드를 실행해 드리겠습니다.\n- 공모전별 상세 분석 요청: 특정 대회의 제출물, 평가 기준, 일정 등을 원문 근거와 함께 요약해 드리겠습니다. summarize_contest를 사용해 상세 정보를 불러오려면 원하는 대회 ID를 알려주세요.\n- 비교 검토: 서로 비교하고 싶은 대회가 있으면 IDs 2개 이상 보내주시면 비교 도구로 특징·제출물, 일정, 평가 방식 등을 비교해 드립니다.\n\n원하시는 대회 ID를 알려주시면 바로 상세 확인 및 팀 적합성 여부를 진행하겠습니다.",
+      "criteria": {
+        "explicit": {},
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "all",
+          "country": "all",
+          "mode": "all",
+          "ai_only": false,
+          "remaining_gt": null,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": false
+      },
+      "tool_calls": [
+        "get_contest_detail",
+        "search_contests"
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "criteria",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 4,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 3066
+        },
+        {
+          "sequence": 5,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 6,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "arguments": {
+            "contest_id": "checklist-missing"
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "get_contest_detail",
+          "cache_hit": false,
+          "duration_ms": 8,
+          "ok": false,
+          "error": {
+            "code": "NOT_FOUND",
+            "message": "공고 ID가 없습니다."
+          }
+        },
+        {
+          "sequence": 8,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "sort": "recommended"
+          }
+        },
+        {
+          "sequence": 9,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 13,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 10,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 41
+        },
+        {
+          "sequence": 11,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 12,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 13,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 10157
+        },
+        {
+          "sequence": 14,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    },
+    {
+      "case": "엄격 조건",
+      "request": "마감까지 360일 초과, 국내만, 온라인만인 대회를 찾아줘. 결과가 없으면 다른 검색어로 한 번 더 보되 기간 조건은 유지해줘.",
+      "elapsed_ms": 8724,
+      "model_errors": [],
+      "answer": "요청하신 조건(마감까지 360일 초과, 국내-only, 온라인만)을 만족하는 대회를 현재 목록에서 추가로 확인해봤지만 해당 조건과 일치하는 결과가 없습니다.\n\n추가 탐색으로 다른 검색어로 한 번 더 시도했으나 역시 조건을 충족하는 공고를 찾지 못했습니다. 제약이 매우 엄격해 결과가 나오지 않는 경우가 많습니다.\n\n다음 중 어떤 방향으로 도와드릴까요?\n- 조건을 조금 완화해도 괜찮은지(예: remaining_gt를 300일이나 180일로 낮추기, country를 국내 포함 글로벌로 확대, mode를 온라인 또는 하이브리드로 확장)\n- 또는 특정 카테고리나 분야를 고정한 채로 비슷한 기간의 공모전/해커톤을 재검색\n\n원하시면 바로 검색을 재개해 최신 목록과 근거를 함께 정리해 드리겠습니다.",
+      "criteria": {
+        "explicit": {
+          "mode": "online",
+          "country": "kr",
+          "remaining_gt": 360
+        },
+        "effective": {
+          "query": "",
+          "kind": "all",
+          "field": "AI",
+          "country": "kr",
+          "mode": "online",
+          "ai_only": false,
+          "remaining_gt": 360,
+          "duration_gt": null,
+          "team_size": null,
+          "include_unknown": false,
+          "sort": "recommended"
+        },
+        "follow_up": true
+      },
+      "tool_calls": [
+        "search_contests",
+        "search_contests"
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "criteria",
+          "stage": "plan"
+        },
+        {
+          "sequence": 2,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 3,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 4,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2343
+        },
+        {
+          "sequence": 5,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 6,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "",
+            "sort": "recommended",
+            "constraints": {
+              "kind": "all",
+              "field": "all",
+              "country": "kr",
+              "mode": "online",
+              "ai_only": false,
+              "remaining_gt": 360,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 7,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 8,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 12
+        },
+        {
+          "sequence": 9,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 10,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 11,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 2677
+        },
+        {
+          "sequence": 12,
+          "kind": "step_enter",
+          "stage": "execute"
+        },
+        {
+          "sequence": 13,
+          "kind": "tool_request",
+          "stage": "execute",
+          "tool": "search_contests",
+          "arguments": {
+            "query": "해커톤",
+            "sort": "recommended",
+            "constraints": {
+              "kind": "all",
+              "field": "AI",
+              "country": "kr",
+              "mode": "online",
+              "ai_only": false,
+              "remaining_gt": 360,
+              "duration_gt": null,
+              "team_size": null,
+              "include_unknown": false,
+              "sort": "recommended"
+            }
+          }
+        },
+        {
+          "sequence": 14,
+          "kind": "tool_response",
+          "stage": "execute",
+          "tool": "search_contests",
+          "cache_hit": false,
+          "duration_ms": 5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "sequence": 15,
+          "kind": "replan",
+          "stage": "judge",
+          "attempt": 1
+        },
+        {
+          "sequence": 16,
+          "kind": "step_exit",
+          "stage": "execute",
+          "duration_ms": 15
+        },
+        {
+          "sequence": 17,
+          "kind": "step_enter",
+          "stage": "plan"
+        },
+        {
+          "sequence": 18,
+          "kind": "llm_decision",
+          "stage": "plan"
+        },
+        {
+          "sequence": 19,
+          "kind": "step_exit",
+          "stage": "plan",
+          "duration_ms": 3614
+        },
+        {
+          "sequence": 20,
+          "kind": "response",
+          "stage": "respond"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /workspace/scratch/56d258d36ce9/contest_radar/../aniplan_day1/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/56d258d36ce9/contest_radar
+plugins: langsmith-0.10.17, anyio-4.16.0
+collecting ... collected 7 items
+
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[search_contest_evidence] PASSED [ 14%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[search_contests] PASSED [ 28%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[summarize_contest] PASSED [ 42%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[get_contest_detail] PASSED [ 57%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[check_team_fit] PASSED [ 71%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[compare_contests] PASSED [ 85%]
+tests/test_tool_contracts.py::test_normal_invalid_and_missing_key[refresh_contests] PASSED [100%]
+
+============================== 7 passed in 0.75s ===============================

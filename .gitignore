@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite3*
+*.pyc
+package.json
+preview_local.py
+
+# Local scheduling state and development helpers
+data/daily-update.*
+*.lock
+*.tmp
+debug_brief.py
+verify_briefs.py
